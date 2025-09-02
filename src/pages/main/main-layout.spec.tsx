@@ -84,11 +84,11 @@ jest.mock('components/ui/menubar', () => ({
   ),
 }));
 
-jest.mock('features/notification/component/notification/notification', () => ({
+jest.mock('features/functional/notification/component/notification/notification', () => ({
   Notification: () => <div data-testid="notification">Notification</div>,
 }));
 
-jest.mock('features/notification/hooks/use-notification', () => ({
+jest.mock('features/functional/notification/hooks/use-notification', () => ({
   useGetNotifications: jest.fn().mockReturnValue({
     data: {
       notifications: [],
