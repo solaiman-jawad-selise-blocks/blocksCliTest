@@ -5,7 +5,7 @@ import { MemoryRouter } from 'react-router-dom';
 import { InvoiceLayout } from './invoice-layout';
 
 // Mock the InvoiceProvider
-jest.mock('../../features/invoices/store/invoice-store', () => ({
+jest.mock('../store/invoice-store', () => ({
   InvoiceProvider: ({ children }: { children: React.ReactNode }) => (
     <div data-testid="invoice-provider">{children}</div>
   ),

@@ -14,7 +14,7 @@ import { useErrorHandler } from 'hooks/use-error-handler';
 import { useSigninMutation } from '../../hooks/use-auth';
 import ErrorAlert from '../../../../components/blocks/error-alert/error-alert';
 import { SignInResponse } from '../../services/auth.service';
-import { SsoSignin } from 'pages/auth/signin/signin-sso';
+import { SsoSignin } from '../../pages/signin/signin-sso';
 import { GRANT_TYPES } from 'constant/auth';
 import { LoginOption } from 'constant/sso';
 

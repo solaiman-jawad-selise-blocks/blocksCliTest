@@ -1,6 +1,6 @@
 import * as React from 'react';
 import { Outlet } from 'react-router-dom';
-import { InvoiceProvider } from '../../features/invoices/store/invoice-store';
+import { InvoiceProvider } from '../store/invoice-store';
 
 export function InvoiceLayout() {
   return (

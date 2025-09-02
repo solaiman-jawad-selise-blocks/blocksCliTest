@@ -1,5 +1,5 @@
 import React, { useCallback } from 'react';
-import MyFilesListView from '../../features/file-manager/components/my-files/my-files-list-view';
+import MyFilesListView from '../components/my-files/my-files-list-view';
 import { ShareWithMeModal } from 'features/file-manager/components/modals/shared-user-modal';
 import { RenameModal } from 'features/file-manager/components/modals/rename-modal';
 import MyFileGridView from 'features/file-manager/components/my-files/my-files-grid-view';
